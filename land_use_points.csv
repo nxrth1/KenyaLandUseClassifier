@@ -1,0 +1,61 @@
+worker_id,date,latitude,longitude,accuracy_m,altitude_m,land_use_field,vegetation_cover,water_presence,soil_type,slope,canopy_pct,photo_taken,notes
+W001,2024-03-01,-1.2921,36.8219,4.2,1645.3,Agricultural,Moderate,No,Loam,Gentle,15,Yes,Maize crops
+W001,2024-03-01,-1.2950,36.8198,4.5,1647.2,Forest,Dense,No,Loam,Moderate,75,Yes,Indigenous trees
+W001,2024-03-01,-1.2918,36.8260,3.9,1640.5,Urban,Sparse,No,Clay,Flat,5,Yes,Residential
+W001,2024-03-01,-1.2955,36.8250,7.1,1642.0,Wetland,Dense,Yes,Peaty,Flat,25,Yes,Papyrus swamp
+W001,2024-03-01,-1.2908,36.8245,5.1,1641.8,Grassland,Dense,No,Clay,Flat,8,Yes,Pasture
+W001,2024-03-01,-1.2962,36.8212,6.2,1649.0,Forest,Dense,No,Peaty,Moderate,82,Yes,
+W001,2024-03-01,-1.2934,36.8231,3.8,1643.1,Agricultural,Moderate,No,Loam,Gentle,12,Yes,
+W001,2024-03-01,-1.2940,36.8285,5.5,1636.4,Settlement,Sparse,No,Sandy,Flat,3,Yes,Homestead
+W001,2024-03-01,-1.2901,36.8273,4.7,1638.9,Urban,None,No,Clay,Flat,2,Yes,Road
+W001,2024-03-01,-1.2972,36.8238,4.3,1644.7,Agricultural,Moderate,Seasonal,Loam,Gentle,10,Yes,Tea
+W002,2024-03-01,-1.3010,36.8180,3.5,1650.2,Forest,Dense,No,Loam,Steep,88,Yes,Thick canopy
+W002,2024-03-01,-1.3025,36.8165,4.1,1652.8,Forest,Dense,No,Loam,Steep,91,Yes,
+W002,2024-03-01,-1.2998,36.8192,5.8,1648.3,Shrubland,Moderate,No,Sandy,Moderate,35,Yes,
+W002,2024-03-01,-1.3040,36.8150,6.3,1655.1,Forest,Dense,No,Peaty,Moderate,78,Yes,
+W002,2024-03-01,-1.3055,36.8138,4.9,1657.4,Barren,None,No,Sandy,Flat,0,Yes,Rocky
+W002,2024-03-01,-1.3068,36.8122,3.7,1659.2,Barren,None,No,Sandy,Gentle,0,Yes,
+W002,2024-03-01,-1.2985,36.8205,5.2,1646.6,Grassland,Moderate,No,Clay,Flat,5,Yes,Cattle
+W002,2024-03-01,-1.2970,36.8218,12.4,1644.1,Agricultural,Sparse,No,Loam,Gentle,8,Yes,Bad GPS
+W002,2024-03-01,-1.3015,36.8175,4.0,1651.0,Wetland,Dense,Yes,Peaty,Flat,30,Yes,River edge
+W002,2024-03-01,-1.3030,36.8160,5.1,1653.5,Agricultural,Moderate,No,Loam,Gentle,15,Yes,
+W003,2024-03-02,-1.2880,36.8300,3.2,1635.8,Urban,Sparse,No,Clay,Flat,3,Yes,Town centre
+W003,2024-03-02,-1.2895,36.8315,4.6,1634.2,Urban,None,No,Clay,Flat,1,Yes,Market
+W003,2024-03-02,-1.2845,36.8352,6.7,1629.8,Water Body,None,Yes,Sandy,Flat,0,Yes,Lake shore
+W003,2024-03-02,-1.2830,36.8365,5.5,1628.3,Water Body,None,Yes,Sandy,Flat,0,Yes,
+W003,2024-03-02,-1.2868,36.8290,4.1,1636.4,Agricultural,Moderate,No,Loam,Gentle,18,Yes,Vegetable
+W003,2024-03-02,-1.2858,36.8340,3.8,1631.5,Urban,None,No,Clay,Flat,0,Yes,Industrial
+W003,2024-03-02,-1.2870,36.8328,5.3,1633.0,Settlement,Sparse,No,Clay,Flat,5,Yes,
+W003,2024-03-02,-1.2882,36.8278,4.9,1638.1,Agricultural,Moderate,Seasonal,Loam,Gentle,20,Yes,
+W003,2024-03-02,-1.2855,36.8310,4.3,1632.1,Grassland,Dense,No,Clay,Flat,12,Yes,
+W003,2024-03-02,-1.2840,36.8298,3.9,1633.8,Grassland,Moderate,No,Loam,Flat,8,Yes,
+W004,2024-03-02,-1.2820,36.8250,4.5,1640.2,Forest,Dense,No,Peaty,Moderate,70,Yes,Riverine
+W004,2024-03-02,-1.2808,36.8238,5.1,1642.7,Forest,Dense,No,Peaty,Moderate,85,Yes,
+W004,2024-03-02,-1.2815,36.8225,5.4,1643.5,Wetland,Dense,Yes,Peaty,Flat,28,Yes,Marsh
+W004,2024-03-02,-1.2800,36.8212,3.6,1645.2,Wetland,Dense,Yes,Peaty,Flat,35,Yes,
+W004,2024-03-02,-1.2860,36.8252,6.1,1639.4,Agricultural,Dense,No,Loam,Gentle,22,Yes,Banana
+W004,2024-03-02,-1.2848,36.8278,4.2,1636.9,Grassland,Moderate,No,Clay,Flat,15,Yes,
+W004,2024-03-02,-1.2835,36.8265,3.7,1638.6,Shrubland,Moderate,No,Sandy,Gentle,42,Yes,
+W004,2024-03-02,-1.2872,36.8240,4.8,1641.8,Agricultural,Moderate,No,Loam,Gentle,18,Yes,
+W004,2024-03-02,-1.2825,36.8270,9.8,1637.3,Forest,Dense,No,Loam,Steep,80,Yes,
+W004,2024-03-02,-1.2840,36.8258,4.1,1638.0,Forest,Dense,No,Loam,Steep,77,Yes,
+W005,2024-03-03,-1.2960,36.8200,3.4,1644.0,Agricultural,Moderate,No,Clay,Flat,10,Yes,Sunflower
+W005,2024-03-03,-1.2935,36.8228,4.2,1639.5,Barren,None,No,Sandy,Flat,0,Yes,Quarry
+W005,2024-03-03,-1.2990,36.8175,3.8,1648.7,Settlement,Sparse,No,Clay,Gentle,4,Yes,Homestead
+W005,2024-03-03,-1.2980,36.8193,5.2,1647.4,Shrubland,Moderate,No,Sandy,Moderate,38,Yes,
+W005,2024-03-03,-1.2967,36.8207,3.9,1645.8,Shrubland,Moderate,No,Sandy,Moderate,44,Yes,
+W005,2024-03-03,-1.2948,36.8215,5.9,1641.8,Grassland,Moderate,No,Clay,Flat,8,Yes,
+W005,2024-03-03,-1.3005,36.8162,4.5,1650.9,Settlement,Sparse,No,Clay,Gentle,5,Yes,
+W005,2024-03-03,-1.2922,36.8240,6.4,1637.2,Urban,None,No,Clay,Flat,2,Yes,Road
+W005,2024-03-03,-1.2910,36.8252,4.0,1635.6,Urban,Sparse,No,Clay,Flat,3,Yes,
+W005,2024-03-03,-1.2975,36.8188,4.7,1646.3,Agricultural,Sparse,No,Sandy,Gentle,6,Yes,
+W006,2024-03-03,-1.2900,36.8150,4.8,1652.1,Forest,Dense,No,Loam,Steep,92,Yes,Montane
+W006,2024-03-03,-1.2915,36.8138,5.3,1654.6,Forest,Dense,No,Peaty,Steep,88,Yes,
+W006,2024-03-03,-1.2888,36.8163,3.6,1649.8,Forest,Dense,No,Loam,Moderate,75,Yes,
+W006,2024-03-03,-1.2875,36.8175,4.1,1647.3,Shrubland,Moderate,No,Sandy,Moderate,40,Yes,Edge
+W006,2024-03-03,-1.2862,36.8188,5.7,1644.9,Grassland,Dense,No,Clay,Flat,18,Yes,
+W006,2024-03-03,-1.2850,36.8200,4.4,1642.5,Agricultural,Dense,Seasonal,Loam,Gentle,25,Yes,Coffee
+W006,2024-03-03,-1.2905,36.8142,6.8,1653.4,Wetland,Dense,Yes,Peaty,Flat,22,Yes,Bog
+W006,2024-03-03,-1.2920,36.8130,4.2,1655.8,Barren,None,No,Sandy,Gentle,0,Yes,Eroded
+W006,2024-03-03,-1.2933,36.8118,5.0,1657.2,Barren,None,No,Sandy,Gentle,0,Yes,
+W006,2024-03-03,-1.2838,36.8213,3.9,1640.2,Agricultural,Moderate,No,Loam,Gentle,15,Yes,
